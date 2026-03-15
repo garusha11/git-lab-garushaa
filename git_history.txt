@@ -1,0 +1,14 @@
+*   00a2c45 Финальные изменения от меня
+|\  
+| * 91e0483 Изменения от другого студента
+* |   8240544 Разрешен конфликт при слиянии feature-1 в master
+|\ \  
+* | | 1386807 Ветка master: добавлен master_file.py, изменен main.py
+| | | * a911cda Update README.md
+| | |/  
+| | * 396a124 Revert "Ветка feature-1: добавлен new_feature.py, изменен main.py"
+| |/  
+| * cbeae9e Ветка feature-1: добавлен new_feature.py, изменен main.py
+|/  
+* b6724a6 Второй коммит: обновлены main.py и todo.txt
+* bfad5be Начальный коммит: добавлены основные файлы
