@@ -1,5 +1,3 @@
-print("Привет из ветки!")
+print('Hello World')
 
-
-
-print("Изменение в ветке feature-1")
+print('Добавлена новая строка')
